@@ -1,19 +1,30 @@
 Welcome to the toolbox wiki!
 
-Many and varied items here, mostly just for my personal reference but occasionally for early development of more serious tools.
+Many and varied items here, mostly just for my personal reference but occasionally for more serious tools.
+* amsr2.filter
 * cice_tools
-* ### dataflow
+* climo
+* [[cluster]]
+* conc_uncertainty
+* dataflow
 * emily
+* evo_lapl
+* ims
 * like_codata
 * misc
 * model_eval
-* modules
-* ### nwp
+* multicore
+* nnregression
+* nwp
+* osisaf
+* overlay
 * plot_cice
 * posteriori_to_nc
 * qscripts
 * shells
+* sklearn
 * unique
-* ### voronoi
-* ### yopp_sitemip
+* viirs
+* voronoi
+* yopp_sitemip
  
